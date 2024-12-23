@@ -9,9 +9,9 @@ If you want to mint multiple NFTs at once, you can upload a CSV file containing 
       - **assetName (Required)**:The name of the asset being minted. This is a required field and should be a unique identifier for the asset (e.g., "txze001").
       - **quantity (Optional)**:  
       The quantity of the asset to be minted. If this field is not provided, the default value will be `1`. If you wish to mint multiple copies of the same asset, specify the quantity (e.g., "5").
-      - **receiver (Optional)**: The Cardano address of the recipient who will receive the user token after minting. If this field is left empty (`null`), the minted asset will be sent to the address of the minting user.
+      - **receiver (Optional)**: The Cardano address of the recipient who will receive the user token after minting. If this field is left empty (``), the minted asset will be sent to the address of the minting user.
       - **metadata[attributes]**:   Additional metadata for the asset. You can define custom attributes such as `name`, `image`, `mediaType`, `rarity`, etc. These fields can be specified for each asset to provide extra details about the NFT.  
-      
+
    - Example CSV format or [Download a sample CSV file here](https://cip68.cardano2vn.io/demo.csv)
    ```csv
       assetName,metadata[name],metadata[image],metadata[mediaType],metadata[rarity],receiver
