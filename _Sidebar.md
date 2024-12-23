@@ -4,7 +4,7 @@
 
 # User Guide
 [Authentication][authentication]
-* Dashboard
+Dashboard
 * [Profile][profile]
 * [Update][update] 
 * [Burn][burn]
