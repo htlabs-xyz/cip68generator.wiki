@@ -1,6 +1,6 @@
 # About
 
-[![About Image][images-about]][app-url]
+[![About Image][images-about]][app-url]{:target="_blank"}
 
 Beautiful documentation starts with the content you create — and GitBook makes it easy to get started with any pre-existing content.
 
