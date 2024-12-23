@@ -17,6 +17,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[about]: /about
-[screenshots]: /screenshots
-[usermanual]: /User-manual
+[about]: https://github.com/htlabs-xyz/cip68generator/wiki/about
+[screenshots]: https://github.com/htlabs-xyz/cip68generator/wiki/screenshots
+[usermanual]: https://github.com/htlabs-xyz/cip68generator/wiki/User-manual
