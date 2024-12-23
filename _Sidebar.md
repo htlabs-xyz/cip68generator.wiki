@@ -1,4 +1,4 @@
-# My menu
+# Home
 * [About][about]
 * [Screenshots][screenshots]
 
