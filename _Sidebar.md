@@ -3,7 +3,7 @@
 * [Screenshots][screenshots]
 
 # User Guide
-###[Authentication][authentication]
+> [Authentication][authentication]
 ** Dashboard **
 * [Profile][profile]
 * [Update][update] 
