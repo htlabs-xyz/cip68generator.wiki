@@ -1,7 +1,6 @@
 # My menu
 * [About][about]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Screenshots][screenshots]
 
 # My menu
 * [Home][home]
@@ -19,5 +18,5 @@
 * [User manual][usermanual]
 
 [about]: wiki/about
-[techdocs]: wiki/Technical-documentation
+[screenshots]: wiki/screenshots
 [usermanual]: wiki/User-manual
