@@ -1,4 +1,3 @@
-# User Guide: Authentication with Wallet  
 
 Cip68Generator uses Cardano wallets for user authentication through **Wallet connection** and **Message signing**. Follow the steps below to get started.  
 
