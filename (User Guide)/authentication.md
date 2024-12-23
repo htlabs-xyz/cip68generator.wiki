@@ -56,8 +56,4 @@ Message signing is the primary step to verify your wallet ownership.
    - Ensure your wallet is installed correctly and has the necessary permissions in your browser.  
 
 - **Support:**  
-   - If you encounter issues during connection or message signing, visit the **Support** section in the app or contact us at: support@yourdomain.com.  
-
----
-
-**Enjoy using the application!** 🚀
+   - If you encounter issues during connection or message signing, visit the **Support** section in the app or contact us at: support@yourdomain.com.
