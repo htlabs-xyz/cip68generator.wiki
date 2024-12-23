@@ -15,3 +15,4 @@ In the **Profile** section, you can view all the NFTs in your connected wallet a
    - Click on any NFT to see more detailed information, including metadata, transaction history, and options to manage your NFTs (e.g., transfer, burn, etc.).
 
 ![image](https://github.com/user-attachments/assets/44cc8925-c137-4a6d-bd51-355fc6ea59ef)
+![image](https://github.com/user-attachments/assets/35e78e94-76cd-4416-bacc-069de5ba5c93)
