@@ -18,8 +18,10 @@ We support the following Cardano wallets:
    - **If you don’t see any options**, ensure you have installed one of the supported wallets in your browser.  
 
 3. **Grant access.**  
-   - Your wallet will request permission for the application to access your wallet address.  
+   - Your wallet will request permission for the application to access your wallet address.
+   ![image](https://github.com/user-attachments/assets/2828e18f-9915-4a3b-ac46-ff1aa629acd4)
    - Click **Approve** or **Connect** to proceed.
+
 ---
 
 ## **2. Sign a Message**  
@@ -33,8 +35,9 @@ Message signing is the primary step to verify your wallet ownership.
 
 2. **Review the message content.**  
    - The application will display a message to sign, for example:  
-     
 
+![image](https://github.com/user-attachments/assets/2828e18f-9915-4a3b-ac46-ff1aa629acd4)
+     
 3. **Sign the message using your wallet.**  
    - Your wallet will display a popup requesting confirmation to sign.  
    - Click **Sign** in the popup.  
