@@ -1,6 +1,6 @@
 # About
 
-<figure><img src="/images/about.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="images/about.png" alt=""><figcaption></figcaption></figure>
 
 Beautiful documentation starts with the content you create — and GitBook makes it easy to get started with any pre-existing content.
 

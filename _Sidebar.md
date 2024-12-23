@@ -18,6 +18,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[about]: wiki/Home
+[about]: wiki/about
 [techdocs]: wiki/Technical-documentation
 [usermanual]: wiki/User-manual
