@@ -3,8 +3,8 @@
 * [Screenshots][screenshots]
 
 # User Guide
-[Authentication][authentication]
-Dashboard
+### [Authentication][authentication]
+### Dashboard
 * [Profile][profile]
 * [Update][update] 
 * [Burn][burn]
