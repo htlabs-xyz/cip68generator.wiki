@@ -5,7 +5,7 @@ The **metadata functionality** allows you to store your metadata so that it can 
 ### Step 1: Create a Collection
 First, you need to have a **collection** (used to group metadata with common features). You can create a collection here.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/35712c92-e197-4789-aea3-95c27173c666/23f75f2b-a39a-4dd7-b867-6d57e122ea0e/image.png)
+![image.png](https://tid.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F35712c92-e197-4789-aea3-95c27173c666%2F23f75f2b-a39a-4dd7-b867-6d57e122ea0e%2Fimage.png?table=block&id=165f41be-0579-8064-b45b-f1b74378db23&spaceId=35712c92-e197-4789-aea3-95c27173c666&width=2000&userId=&cache=v2)
 
 ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/35712c92-e197-4789-aea3-95c27173c666/2e1c65c8-0c36-4100-a15c-2faca7292257/image.png)
 
