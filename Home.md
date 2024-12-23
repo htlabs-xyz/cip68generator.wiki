@@ -1,6 +1,8 @@
 # Home
 * [About][about]
+* [FAQ][faq]
 * [Screenshots][screenshots]
+
 
 # User Guide
 ### [Authentication][authentication]
@@ -24,6 +26,8 @@
 ### Other
 
 [about]: https://github.com/htlabs-xyz/cip68generator/wiki/about
+[faq]: https://github.com/htlabs-xyz/cip68generator/wiki/faq
+[service-limits]: https://github.com/htlabs-xyz/cip68generator/wiki/service-limits
 [screenshots]: https://github.com/htlabs-xyz/cip68generator/wiki/screenshots
 [authentication]: https://github.com/htlabs-xyz/cip68generator/wiki/authentication
 [profile]: https://github.com/htlabs-xyz/cip68generator/wiki/profile
