@@ -17,6 +17,6 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-[about]: wiki/about
-[screenshots]: wiki/screenshots
-[usermanual]: wiki/User-manual
+[about]: /about
+[screenshots]: /screenshots
+[usermanual]: /User-manual
