@@ -32,10 +32,12 @@ If you want to mint multiple NFTs at once, you can upload a CSV file containing 
 3. **Upload the CSV File.**  
    - Click the **"Upload CSV"** button and select the CSV file you prepared in the previous step.
    - The app will read the CSV file and display a preview of the data, including the asset names, quantities, descriptions, and images.
+![image](https://github.com/user-attachments/assets/4077e128-c604-4bc5-9aec-ea450e216ac8)
 
 4. **Review and Confirm Data.**  
    - Check the data preview to ensure everything looks correct. If any information is missing or incorrect, go back and edit the CSV file before re-uploading.
    - Once confirmed, click the **"Proceed to Minting"** button.
+![image](https://github.com/user-attachments/assets/4f69fc3c-38a3-4356-a741-90ac959ed64e)
 
 5. **Create the Mint Transactions.**  
    - The application will generate a minting transaction for each row in the CSV file, creating one or more NFTs based on the quantity specified for each asset.
