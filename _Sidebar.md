@@ -1,7 +1,6 @@
 # Home
 * [About][about]
 * [FAQ][faq]
-* [Service Limits][service-limits]
 * [Screenshots][screenshots]
 
 
