@@ -7,10 +7,10 @@
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# User Guide
+** [Authentication][Authentication]
+** [Profile][profile]
+** [User manual][usermanual]
 
 # My menu
 * [Home][home]
