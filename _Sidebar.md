@@ -8,17 +8,20 @@
 * [Profile][profile]
 * [Update][update] 
 * [Burn][burn]
-* [User manual][usermanual]
+### Mint
+* [Mint One][mint-one]
+* [Mint Many][mint-many] 
+### Utilities
+* [Collection Metadata][metadata]
+* [Storage][storage] 
+* [Fast Collection][fast-collection]
 
-# User Guide
-** [Authentication][authentication]
-** [Profile][profile]
-** [User manual][usermanual]
-
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Deploy Guide
+### Docker
+* [Standalone][standalone]
+* [Docker Compose][compose] 
+### [Pm2][pm2]
+### Other
 
 [about]: https://github.com/htlabs-xyz/cip68generator/wiki/about
 [screenshots]: https://github.com/htlabs-xyz/cip68generator/wiki/screenshots
@@ -26,4 +29,13 @@
 [profile]: https://github.com/htlabs-xyz/cip68generator/wiki/profile
 [update]: https://github.com/htlabs-xyz/cip68generator/wiki/update
 [burn]: https://github.com/htlabs-xyz/cip68generator/wiki/burn
+[metadata]: https://github.com/htlabs-xyz/cip68generator/wiki/metadata
+[storage]: https://github.com/htlabs-xyz/cip68generator/wiki/storage
+[fast-collection]: https://github.com/htlabs-xyz/cip68generator/wiki/fast-collection
+
+[mint-one]: https://github.com/htlabs-xyz/cip68generator/wiki/mint-one
+[mint-many]: https://github.com/htlabs-xyz/cip68generator/wiki/mint-many
+[standalone]: https://github.com/htlabs-xyz/cip68generator/wiki/standalone
+[pm2]: https://github.com/htlabs-xyz/cip68generator/wiki/pm2
+
 
