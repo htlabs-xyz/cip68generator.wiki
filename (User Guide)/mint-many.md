@@ -1,5 +1,4 @@
-```markdown
-## **7. Mint Many NFTs (via CSV Upload)**
+
 
 If you want to mint multiple NFTs at once, you can upload a CSV file containing the metadata for each NFT. This allows you to mint many NFTs in bulk with minimal effort.
 
@@ -41,8 +40,3 @@ If you want to mint multiple NFTs at once, you can upload a CSV file containing 
 7. **Complete the Minting Process.**  
    - After signing, the app will send the minting transactions to the blockchain.  
    - Once the transactions are confirmed, the NFTs will be minted, and you will receive a success notification.
-
----
-
-**Enjoy your newly minted NFTs!** 🚀
-```
