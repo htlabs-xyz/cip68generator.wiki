@@ -35,6 +35,5 @@
 [mint-one]: https://github.com/htlabs-xyz/cip68generator/wiki/mint-one
 [mint-many]: https://github.com/htlabs-xyz/cip68generator/wiki/mint-many
 [standalone]: https://github.com/htlabs-xyz/cip68generator/wiki/standalone
+[compose]: https://github.com/htlabs-xyz/cip68generator/wiki/compose
 [pm2]: https://github.com/htlabs-xyz/cip68generator/wiki/pm2
-
-
