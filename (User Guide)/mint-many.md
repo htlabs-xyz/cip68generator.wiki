@@ -12,7 +12,7 @@ If you want to mint multiple NFTs at once, you can upload a CSV file containing 
      - **Image URL**: The URL or path to the image representing the NFT (optional).
      - **Attributes**: Any additional attributes or metadata fields (optional, depending on your requirements).
 
-   - Example CSV format:
+   - Example CSV format or [Download a sample CSV file here](https://cip68.cardano2vn.io/demo.csv)
    ```csv
       assetName,metadata[name],metadata[image],metadata[mediaType],metadata[rarity],receiver
       txze001,txz #001,ipfs://QmUuLmyGzwQvkLXiAcLnQvN1cNeRgWUV8SCCwmWXbKzQFf,image/png,Legendary,addr_test1qztzax7n9re09ddtnvlqa64z4f8r392msc3d508yer59st2l57rhn8jy2g3whfjkuvx2unlxx6vp8uwjqkq3fzevynqs32zx8h
