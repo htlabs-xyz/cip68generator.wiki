@@ -13,18 +13,18 @@ If you want to mint multiple NFTs at once, you can upload a CSV file containing 
      - **Attributes**: Any additional attributes or metadata fields (optional, depending on your requirements).
 
    - Example CSV format:
-     ```csv
-     assetName,metadata[name],metadata[image],metadata[mediaType],metadata[rarity],receiver
-   txze001,txz #001,ipfs://QmUuLmyGzwQvkLXiAcLnQvN1cNeRgWUV8SCCwmWXbKzQFf,image/png,Legendary,addr_test1qztzax7n9re09ddtnvlqa64z4f8r392msc3d508yer59st2l57rhn8jy2g3whfjkuvx2unlxx6vp8uwjqkq3fzevynqs32zx8h
-   txze002,txz #002,ipfs://QmaNjjDUGBq5HzpzbZsphDiecVFEr6t9gmjPXZtnpLec9R,image/png,Mythic,addr_test1qzt2wgkxc53qtakpz6c2xdzwxg6q66v9ynan49u3s04scf4jf7688mxj8cud53r3wgtfhzd3050u4znr8zn09r2as6kscdxzvx
-   txze003,txz #003,ipfs://QmTSeWYfdERbZf9R3xheMYdRdd1dmwv6ZTt2uyecbyjbpq,image/png,Rare,addr_test1qzt2wgkxc53qtakpz6c2xdzwxg6q66v9ynan49u3s04scf4jf7688mxj8cud53r3wgtfhzd3050u4znr8zn09r2as6kscdxzvx
-   txze004,txz #004,ipfs://QmdkjEQVefievn8gUDT38Ky8Xd6ZHJxnAUHNhhWVhyTbfZ,image/png,Legendary,addr_test1qzt2wgkxc53qtakpz6c2xdzwxg6q66v9ynan49u3s04scf4jf7688mxj8cud53r3wgtfhzd3050u4znr8zn09r2as6kscdxzvx
-   txze005,txz #005,ipfs://QmQ1ejUVfPfvbDGjYXAG2JYecGBgG3d3rooSy3rGvveaxP,image/png,Mythic,
-   txze006,txz #006,ipfs://QmRjpBXyxiH44o4e187cZPH2vvHGfLPpPD7GAzdZSbd8vz,image/png,Common,
-   txze007,txz #007,ipfs://QmRjpBXyxiH44o4e187cZPH2vvHGfLPpPD7GAzdZSbd8vz,image/png,Mythic,
-   txze008,txz #008,ipfs://QmUsk1tEgES5HD2MRDekrxo6a189v9yM9eArJbR4qdvehK,image/png,Mythic,
-   txze009,txz #009,ipfs://QmWZS5Rf5n3GvQLjgSjwSrb1cfFW7GmVoRp5y6YF6Wi9LD,image/png,Rare,
-     ```
+   ```csv
+      assetName,metadata[name],metadata[image],metadata[mediaType],metadata[rarity],receiver
+      txze001,txz #001,ipfs://QmUuLmyGzwQvkLXiAcLnQvN1cNeRgWUV8SCCwmWXbKzQFf,image/png,Legendary,addr_test1qztzax7n9re09ddtnvlqa64z4f8r392msc3d508yer59st2l57rhn8jy2g3whfjkuvx2unlxx6vp8uwjqkq3fzevynqs32zx8h
+      txze002,txz #002,ipfs://QmaNjjDUGBq5HzpzbZsphDiecVFEr6t9gmjPXZtnpLec9R,image/png,Mythic,addr_test1qzt2wgkxc53qtakpz6c2xdzwxg6q66v9ynan49u3s04scf4jf7688mxj8cud53r3wgtfhzd3050u4znr8zn09r2as6kscdxzvx
+      txze003,txz #003,ipfs://QmTSeWYfdERbZf9R3xheMYdRdd1dmwv6ZTt2uyecbyjbpq,image/png,Rare,addr_test1qzt2wgkxc53qtakpz6c2xdzwxg6q66v9ynan49u3s04scf4jf7688mxj8cud53r3wgtfhzd3050u4znr8zn09r2as6kscdxzvx
+      txze004,txz #004,ipfs://QmdkjEQVefievn8gUDT38Ky8Xd6ZHJxnAUHNhhWVhyTbfZ,image/png,Legendary,addr_test1qzt2wgkxc53qtakpz6c2xdzwxg6q66v9ynan49u3s04scf4jf7688mxj8cud53r3wgtfhzd3050u4znr8zn09r2as6kscdxzvx
+      txze005,txz #005,ipfs://QmQ1ejUVfPfvbDGjYXAG2JYecGBgG3d3rooSy3rGvveaxP,image/png,Mythic,
+      txze006,txz #006,ipfs://QmRjpBXyxiH44o4e187cZPH2vvHGfLPpPD7GAzdZSbd8vz,image/png,Common,
+      txze007,txz #007,ipfs://QmRjpBXyxiH44o4e187cZPH2vvHGfLPpPD7GAzdZSbd8vz,image/png,Mythic,
+      txze008,txz #008,ipfs://QmUsk1tEgES5HD2MRDekrxo6a189v9yM9eArJbR4qdvehK,image/png,Mythic,
+      txze009,txz #009,ipfs://QmWZS5Rf5n3GvQLjgSjwSrb1cfFW7GmVoRp5y6YF6Wi9LD,image/png,Rare,
+   ```
 
 2. **Go to the "Mint Many" Section.**  
    - Navigate to the **Mint Many** tab in the navigation menu or choose the "Mint Many" option from the dashboard.
