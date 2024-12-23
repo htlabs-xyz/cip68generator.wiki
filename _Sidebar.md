@@ -32,7 +32,6 @@
 [metadata]: https://github.com/htlabs-xyz/cip68generator/wiki/metadata
 [storage]: https://github.com/htlabs-xyz/cip68generator/wiki/storage
 [fast-collection]: https://github.com/htlabs-xyz/cip68generator/wiki/fast-collection
-
 [mint-one]: https://github.com/htlabs-xyz/cip68generator/wiki/mint-one
 [mint-many]: https://github.com/htlabs-xyz/cip68generator/wiki/mint-many
 [standalone]: https://github.com/htlabs-xyz/cip68generator/wiki/standalone
